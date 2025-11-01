@@ -1,0 +1,89 @@
+body{
+    font-family: 'opensans',sans-serif;
+    background-color: black;
+}
+.container{
+    width:1000px;
+    height: 550px;
+    background-color: url('M.jpg');
+    margin: 20px auto;
+}
+.calculator {
+    width: 360px;
+    height: 520px;
+    background-color: hsl(204 , 14%, 93%);
+    margin: 0px auto;
+    top: 20px;
+    position: relative;
+    border-radius: 5px;
+    box-shadow: 0px 4px 80px 0px rgba(231,252,4,0.2);
+}
+.keyboard {
+    height: 400px;
+}
+.operator ,
+.number ,
+.empty {
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    border-radius: 50% ;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.number ,
+.empty {
+    background-color:  #eaedef;
+}
+
+.operator ,
+.number {
+    cursor: pointer;
+}
+
+.operator:active ,
+.number:active {
+    font-size: 13px;
+}
+#result {
+    height: 120px;
+}
+
+#history {
+    height: 15px;
+    text-align: right;
+    margin: 0 20px;
+    padding-top: 20px;
+    font-size: 15px;
+    color: antiquewhite;
+}
+
+#output {
+    height: 60px;
+    text-align: right;
+    font-size: 30px;
+    margin: 10px 20px;
+}
+
+button:nth-child(4) {
+    font-size: 20px;
+    color: royalblue;
+}
+button:nth-child(8) {
+    font-size: 20px;
+    color: green ;
+}
+button:nth-child(12) {
+    font-size: 20px;
+    color:aqua;
+}
+button:nth-child(16) {
+    font-size: 20px;
+    color: sandybrown;
+}
+button:nth-child(17) {
+    font-size: 20px;
+    color: tomato;
+}
